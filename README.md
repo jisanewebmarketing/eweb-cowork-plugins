@@ -87,6 +87,20 @@ eweb-cowork-marketplace/
 3. Bump the marketplace `version` in `marketplace.json` (e.g. 1.0.0 → 1.1.0 for a new plugin).
 4. Commit and push. Done.
 
+## Impeccable skills
+
+To install the [Impeccable](https://impeccable.style) AI-harness skills into
+this repo's `.claude/skills/`, run:
+
+```bash
+scripts/install-impeccable-skills.sh
+```
+
+The skill bundle is downloaded from `impeccable.style`, which must be on the
+session's network allowlist. See [docs/impeccable-skills.md](docs/impeccable-skills.md)
+for setup, the allowlist requirement, and how to install elsewhere and commit
+the result.
+
 ## Maintainer
 
 E-Web Marketing — Senior SEO Strategy Team
